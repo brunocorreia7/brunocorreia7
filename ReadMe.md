@@ -59,16 +59,11 @@ Gosto de desenvolver sistemas, automatizar processos, e resolver problemas usand
 <h2>📈 Estatísticas do GitHub</h2>
 
 <div align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=brunocorreia7&show_icons=true&theme=tokyonight"
-    height="180"
-  />
+  <img src="https://github-readme-stats.vercel.app/api?username=brunocorreia7&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brunocorreia7&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=brunocorreia7&theme=tokyonight&hide_border=true" height="170" />
 </div>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brunocorreia7&layout=compact&theme=tokyonight" />
-
-<img src="https://streak-stats.demolab.com?user=brunocorreia7&theme=tokyonight" />
-
 
 
 ---
