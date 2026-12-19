@@ -56,6 +56,12 @@ Gosto de desenvolver sistemas, automatizar processos, e resolver problemas usand
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/insomnia/insomnia-original.svg" alt="insomnia" height="50"/>
 </p>
 
+## 📈 Estatísticas do GitHub
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=brunoanalista7&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+</div>
+
 
 
 
