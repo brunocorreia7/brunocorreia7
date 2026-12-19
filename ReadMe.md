@@ -65,7 +65,7 @@ Gosto de desenvolver sistemas, automatizar processos, e resolver problemas usand
   />
 </div>
 
-
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brunocorreia7&layout=compact&theme=tokyonight" />
 
 
 
