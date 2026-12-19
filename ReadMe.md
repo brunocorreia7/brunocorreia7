@@ -60,7 +60,7 @@ Gosto de desenvolver sistemas, automatizar processos, e resolver problemas usand
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=brunoanalista7&show_icons=true&theme=tokyonight"
+    src="https://github-readme-stats.vercel.app/api?username=brunocorreia7&show_icons=true&theme=tokyonight"
     height="180"
   />
 </div>
