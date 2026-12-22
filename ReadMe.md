@@ -41,7 +41,7 @@ Gosto de desenvolver sistemas, automatizar processos, e resolver problemas usand
 
 ### 🛢️ Databases & Tools
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,docker,git,github" alt="MySQL, PostgreSQL, Docker, Git, GitHub"/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,docker,git,github,vscode" alt="MySQL, PostgreSQL, Redis, Docker, Git, GitHub, VS Code"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/insomnia/insomnia-original.svg" alt="Insomnia" height="48"/>
 </p>
 <p align="center"><sub>MySQL · PostgreSQL · Redis · Docker · Git · GitHub · VS Code · Insomnia</sub></p>
