@@ -39,12 +39,12 @@ Gosto de desenvolver sistemas, automatizar processos, e resolver problemas usand
 </p>
 <p align="center"><sub>HTML5 · CSS3 · JavaScript · React</sub></p>
 
-### 🛢️ Banco de Dados & Ferramentas
+### 🛢️ Databases & Tools
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,postgres,docker,git,github" alt="MySQL, PostgreSQL, Docker, Git, GitHub"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/insomnia/insomnia-original.svg" alt="Insomnia" height="48"/>
 </p>
-<p align="center"><sub>MySQL · PostgreSQL · Docker · Git · GitHub · Insomnia</sub></p>
+<p align="center"><sub>MySQL · PostgreSQL · Redis · Docker · Git · GitHub · VS Code · Insomnia</sub></p>
 
 
 <h2>📈 Estatísticas do GitHub</h2>
