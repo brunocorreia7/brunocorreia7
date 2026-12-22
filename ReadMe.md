@@ -29,28 +29,22 @@ Gosto de desenvolver sistemas, automatizar processos, e resolver problemas usand
 
 ### ⚙️ Back-end
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="50"/>
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi" alt="Python, Django, FastAPI"/>
 </p>
+<p align="center"><sub>Python · Django · FastAPI</sub></p>
 
 ### 🌐 Front-end
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="50"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" alt="HTML5, CSS3, JavaScript, React"/>
 </p>
+<p align="center"><sub>HTML5 · CSS3 · JavaScript · React</sub></p>
 
 ### 🛢️ Banco de Dados & Ferramentas
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/insomnia/insomnia-original.svg" height="50"/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,docker,git,github" alt="MySQL, PostgreSQL, Docker, Git, GitHub"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/insomnia/insomnia-original.svg" alt="Insomnia" height="48"/>
 </p>
+<p align="center"><sub>MySQL · PostgreSQL · Docker · Git · GitHub · Insomnia</sub></p>
 
 
 <h2>📈 Estatísticas do GitHub</h2>
