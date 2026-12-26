@@ -1,6 +1,6 @@
 ## 👨‍💻 Sobre mim  
 
-Gosto de desenvolver sistemas, automatizar processos, e resolver problemas usando tecnologia.
+Desenvolvo soluções voltadas à resolução de problemas e às necessidades do negócio.
  
 ## 🌐 Redes Sociais e Contato
 
