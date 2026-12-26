@@ -19,27 +19,23 @@ Desenvolvo soluções voltadas à resolução de problemas e às necessidades do
 <h2>🚀 Meus Projetos</h2>
 
 <table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://brunocorreia7.github.io/meuportifolio/">
-        <img src="https://image.thum.io/get/maxAge/24/width/600/crop/700/https://brunocorreia7.github.io/meuportifolio/"
-             width="100%" alt="Meu Portfólio">
-        <br>
-        <strong>🌐 Meu Portfólio</strong>
-      </a>
-    </td>
-
-    <td width="50%" align="center">
-      <a href="https://indexhtml-rosy-phi-30.vercel.app/">
-        <img src="https://image.thum.io/get/maxAge/24/width/600/crop/700/https://indexhtml-rosy-phi-30.vercel.app/"
-             width="100%" alt="Colmeia">
-        <br>
-        <strong>🌐 Colmeia</strong>
-      </a>
-    </td>
-  </tr>
+<tr>
+<td width="50%" align="center">
+<a href="https://brunocorreia7.github.io/meuportifolio/">
+<img src="https://image.thum.io/get/maxAge/24/width/600/crop/700/https://brunocorreia7.github.io/meuportifolio/" width="100%" alt="Meu Portfólio">
+<br>
+<strong>🌐 Meu Portfólio</strong>
+</a>
+</td>
+<td width="50%" align="center">
+<a href="https://indexhtml-rosy-phi-30.vercel.app/">
+<img src="https://image.thum.io/get/maxAge/24/width/600/crop/700/https://indexhtml-rosy-phi-30.vercel.app/" width="100%" alt="Colmeia">
+<br>
+<strong>🌐 Colmeia</strong>
+</a>
+</td>
+</tr>
 </table>
-
 
 
 
