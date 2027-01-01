@@ -46,7 +46,7 @@ Desenvolvo soluções voltadas à resolução de problemas e às necessidades do
 
 ### ⚙️ Back-end
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,fastapi" alt="Python, Django, FastAPI, nodejs"/>
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,nodejs" alt="Python, Django, FastAPI, nodejs"/>
 </p>
 <p align="center"><sub>Python · Django · FastAPI · Node.js </sub></p>
 
