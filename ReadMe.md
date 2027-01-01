@@ -60,7 +60,7 @@ Desenvolvo soluções voltadas à resolução de problemas e às necessidades do
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,docker,git,github,vscode" alt="MySQL, PostgreSQL, Redis, Docker, Git, GitHub, VS Code "/>
   
-<p align="center"><sub>MySQL · PostgreSQL · Redis · Docker · Git · GitHub · VS Code · Insomnia </sub></p>
+<p align="center"><sub>MySQL · PostgreSQL · Redis · Docker · Git · GitHub · VS Code ·</sub></p>
 
 
 <h2>📈 Estatísticas do GitHub</h2>
